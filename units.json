@@ -1,0 +1,4 @@
+{
+  "length": ["mm", "cm", "m", "km", "in", "ft", "yd", "mi"],
+  "temperature": ["C", "F", "K"]
+}
